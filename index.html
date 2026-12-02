@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ian Ferrufino | Circuitos eléctricos y polinomios</title>
+<style>
+:root{--navy:#0b1730;--blue:#1769e0;--cyan:#35c2e8;--ink:#17233b;--muted:#60708a;--bg:#f4f7fc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:rgba(11,23,48,.97);color:white;position:sticky;top:0;z-index:10}
+nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--cyan)}
+nav a{color:#eaf2ff;text-decoration:none;margin-left:18px;font-size:.93rem}nav a:hover{color:var(--cyan)}
+.hero{background:radial-gradient(circle at 80% 20%,#2457a4 0,transparent 32%),linear-gradient(135deg,#0b1730,#102e59);color:white;padding:92px 22px 86px}
+.hero-inner{max-width:1100px;margin:auto}.eyebrow{color:#72dff5;text-transform:uppercase;letter-spacing:2px;font-size:.8rem;font-weight:bold}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;margin:14px 0 18px;max-width:800px}
+.hero p{font-size:1.15rem;color:#d9e7fa;max-width:650px}.btn{display:inline-block;background:var(--cyan);color:#08203d;text-decoration:none;font-weight:bold;padding:12px 20px;border-radius:9px;margin-top:16px}
+main{max-width:1100px;margin:auto;padding:56px 22px}.intro{text-align:center;max-width:760px;margin:0 auto 38px}.intro h2{font-size:2rem;margin-bottom:8px}.intro p,.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.card{background:white;border:1px solid #e2e9f3;border-radius:18px;padding:28px;box-shadow:0 8px 28px rgba(18,43,78,.06)}
+.icon{width:54px;height:54px;border-radius:14px;background:#e8f4ff;display:grid;place-items:center;font-size:1.8rem}
+.card h3{font-size:1.5rem;margin:16px 0 8px}.card ul{padding-left:20px;color:#52627b}.card a{color:var(--blue);font-weight:bold;text-decoration:none}
+.section-title{font-size:2rem;margin:0 0 8px}.topic{margin-top:46px}.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.topic-box{background:white;border-radius:14px;padding:22px;border:1px solid #e2e9f3}.topic-box h3{margin:0 0 8px;color:#123b72}
+.formula{background:#0d2040;color:#eaf5ff;border-radius:12px;padding:16px 20px;font-size:1.15rem;font-weight:bold;display:inline-block;margin:8px 0}
+.note{background:#eaf4ff;border-left:4px solid var(--blue);padding:14px 17px;border-radius:8px;color:#24466e;margin-top:12px}
+footer{background:#0b1730;color:#d8e5f7;text-align:center;padding:28px 20px;margin-top:40px}footer strong{color:white}
+@media(max-width:700px){nav{align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}.cards,.topic-grid{grid-template-columns:1fr}.hero{padding:65px 22px}.card{padding:23px}}
+</style>
+</head>
+<body>
+<header><nav><div class="brand">IAN <span>FERRUFINO</span></div><div><a href="#inicio">Inicio</a><a href="#circuitos">Circuitos</a><a href="#polinomios">Polinomios</a></div></nav></header>
+<section class="hero" id="inicio"><div class="hero-inner"><div class="eyebrow">Trabajo escolar · Tecnología y Matemática</div><h1>Circuitos eléctricos y polinomios</h1><p>Un espacio para aprender dos temas importantes: cómo funciona la electricidad en los circuitos y cómo trabajar con expresiones algebraicas.</p><a class="btn" href="#temas">Explorar los temas ↓</a></div></section>
+<main id="temas">
+<div class="intro"><h2>Bienvenidos</h2><p>En esta página se presentan conceptos, fórmulas y ejemplos básicos de cada tema, explicados de manera clara y ordenada.</p></div>
+<div class="cards">
+<article class="card" id="circuitos"><div class="icon">⚡</div><h3>Circuitos eléctricos</h3><p class="muted">La electricidad y las magnitudes que permiten entender el funcionamiento de un circuito.</p><ul><li>Corriente eléctrica</li><li>Tensión y resistencia</li><li>Ley de Ohm</li><li>Leyes de Kirchhoff</li><li>Nodos y circuitos</li></ul><a href="#electricidad">Ver contenido →</a></article>
+<article class="card" id="polinomios"><div class="icon">∑</div><h3>Polinomios</h3><p class="muted">Expresiones algebraicas formadas por números, variables y exponentes enteros no negativos.</p><ul><li>Elementos y clasificación</li><li>Operaciones</li><li>Factorización</li><li>Regla de Ruffini</li><li>Ejercicios</li></ul><a href="#algebra">Ver contenido →</a></article>
+</div>
+<section class="topic" id="electricidad"><h2 class="section-title">⚡ Circuitos eléctricos</h2><p class="muted">Conceptos principales para comprender cómo circula la corriente en un circuito.</p>
+<div class="topic-grid">
+<div class="topic-box"><h3>Corriente eléctrica</h3><p>Es el movimiento ordenado de cargas eléctricas a través de un material conductor. Se mide en amperios (A).</p></div>
+<div class="topic-box"><h3>Tensión eléctrica</h3><p>Es la diferencia de potencial eléctrico entre dos puntos. Se mide en voltios (V).</p></div>
+<div class="topic-box"><h3>Resistencia</h3><p>Es la oposición que presenta un material al paso de la corriente eléctrica. Se mide en ohmios (Ω).</p></div>
+<div class="topic-box"><h3>Ley de Ohm</h3><p>Relaciona tensión, corriente y resistencia.</p><div class="formula">V = I × R</div><p>Ejemplo: si I = 2 A y R = 3 Ω, entonces V = 6 V.</p></div>
+<div class="topic-box"><h3>Ley de Kirchhoff de corrientes</h3><p>En un nodo, la suma de las corrientes que entran es igual a la suma de las corrientes que salen.</p></div>
+<div class="topic-box"><h3>Nodo</h3><p>Es un punto de un circuito donde se unen dos o más elementos o ramas.</p></div>
+</div><div class="note">Para resolver ejercicios, primero identificá los datos, elegí la fórmula correspondiente y reemplazá los valores con sus unidades.</div>
+</section>
+<section class="topic" id="algebra"><h2 class="section-title">∑ Polinomios</h2><p class="muted">Ideas básicas para reconocer, operar y factorizar polinomios.</p>
+<div class="topic-grid">
+<div class="topic-box"><h3>¿Qué es un polinomio?</h3><p>Es una expresión algebraica formada por la suma o resta de monomios. Por ejemplo: 3x² + 2x − 5.</p></div>
+<div class="topic-box"><h3>Elementos</h3><p>Sus elementos incluyen términos, coeficientes, variables, exponentes y término independiente.</p></div>
+<div class="topic-box"><h3>Operaciones</h3><p>Para sumar o restar polinomios, se agrupan los términos semejantes. Para multiplicar, se aplica la propiedad distributiva.</p></div>
+<div class="topic-box"><h3>Factorización</h3><p>Consiste en expresar un polinomio como un producto de factores más simples.</p></div>
+<div class="topic-box"><h3>Regla de Ruffini</h3><p>Es un procedimiento que permite dividir un polinomio por un binomio de la forma x − a, cuando corresponde.</p></div>
+<div class="topic-box"><h3>Ejemplo de factor común</h3><div class="formula">6x² + 9x = 3x(2x + 3)</div><p>Se extrae el factor que aparece en todos los términos.</p></div>
+</div><div class="note">Recordá ordenar los polinomios según sus exponentes y revisar los signos antes de resolver.</div>
+</section>
+</main>
+<footer><strong>Ian Ferrufino</strong><br>Trabajo escolar · Circuitos eléctricos y polinomios</footer>
+</body></html>
